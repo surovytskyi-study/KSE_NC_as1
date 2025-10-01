@@ -1,0 +1,7 @@
+[Unit]
+Description=Service to log top memory processes
+After=network.target
+
+[Service]
+Type=oneshot
+ExecStart=/etc/simpleService.sh

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run simpleService.service every 6 minutes
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=6min
+Unit=simpleService.service
+
+[Install]
+WantedBy=timers.target
